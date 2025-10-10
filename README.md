@@ -64,47 +64,6 @@ Dependencies: requests, pandas.
 
 Prerequisites
 
-To run these scripts, you will need Python 3 installed. You will also need to install the following libraries. You can install them using pip:
-
-code
-Bash
-download
-content_copy
-expand_less
-pip install beautifulsoup4
-pip install requests
-pip install pandas
-pip install selenium
-Usage
-
-Clone the repository:
-
-code
-Bash
-download
-content_copy
-expand_less
-git clone https://github.com/your-username/web-scraping-and-data-collection.git
-cd web-scraping-and-data-collection
-
-Prepare your input files:
-
-For scripts like web_data.py and toxic_backlink_finder.py, make sure you have the required input CSV file (e.g., webdata.csv) in the same directory. The file should contain the URLs you want to process.
-
-Modify the script (if necessary):
-
-Open the script you want to use and modify any hardcoded variables, such as file names or URLs, to fit your needs.
-
-Run the script from your terminal:
-
-code
-Bash
-download
-content_copy
-expand_less
-python toxic_backlink_finder.py
-Disclaimer
-
 When using these scripts, please be responsible and ethical.
 
 Check robots.txt: Always check the robots.txt file of a website before scraping to ensure you are allowed to access its content.
